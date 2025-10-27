@@ -1,0 +1,10 @@
+body {
+    background-color: darkgray;
+}
+
+nav {
+    background-color: whitesmoke;
+    padding: 5%;
+    margin: 5%;
+    text-align: center;
+}
